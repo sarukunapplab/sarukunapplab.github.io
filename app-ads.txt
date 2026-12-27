@@ -1,0 +1,4 @@
+# Sarukun App Lab - app-ads.txt
+# AdMob publisher registration pending.
+# Replace the placeholder with the exact authorized seller line from AdMob.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
