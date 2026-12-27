@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sarukunapplab.github.io/sitemap.xml
